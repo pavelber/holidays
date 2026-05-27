@@ -1,0 +1,10 @@
+.gradle/
+.idea/
+build/
+**/build/
+local.properties
+
+# Release signing secrets. Keep keystore.properties.example committed instead.
+keystore.properties
+*.jks
+*.keystore

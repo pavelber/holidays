@@ -1,0 +1,4 @@
+<resources>
+    <color name="ic_launcher_background">#126B46</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar" />
+</resources>
